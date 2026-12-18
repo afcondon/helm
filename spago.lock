@@ -685,9 +685,7 @@
       }
     },
     "extra_packages": {
-      "hawser": {
-        "path": "../../purescript-hylograph-libs/purescript-hawser"
-      }
+      "hawser": "0.1.1"
     }
   },
   "packages": {
@@ -987,16 +985,20 @@
       ]
     },
     "hawser": {
-      "type": "local",
-      "path": "../../purescript-hylograph-libs/purescript-hawser",
+      "type": "registry",
+      "version": "0.1.1",
+      "integrity": "sha256-LkH4baZX4TlJWx2KnuuH/adjBNxgJ6HZ1c0lbkHepNo=",
       "dependencies": [
         "argonaut-core",
         "arrays",
+        "const",
+        "control",
         "either",
         "foldable-traversable",
         "foreign-object",
         "integers",
         "maybe",
+        "newtype",
         "numbers",
         "prelude",
         "strings",

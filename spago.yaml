@@ -41,5 +41,4 @@ workspace:
     registry: 77.13.1
   extraPackages:
     # Wire descriptions, for the hub's protocol reference under test/ only.
-    hawser:
-      path: ../../purescript-hylograph-libs/purescript-hawser
+    hawser: "0.1.1"
