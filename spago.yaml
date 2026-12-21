@@ -38,7 +38,5 @@ package:
 # PWYF and Triggerfish reach it as a path dependency and ignore this stanza.
 workspace:
   packageSet:
-    registry: 77.13.1
-  extraPackages:
-    # Wire descriptions, for the hub's protocol reference under test/ only.
-    hawser: "0.1.1"
+    registry: 87.4.0
+  extraPackages: {}
