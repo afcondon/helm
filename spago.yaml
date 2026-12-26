@@ -38,5 +38,5 @@ package:
 # PWYF and Triggerfish reach it as a path dependency and ignore this stanza.
 workspace:
   packageSet:
-    registry: 88.0.0
+    registry: 88.0.1
   extraPackages: {}
